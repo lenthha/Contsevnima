@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Contsevnim"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Kursov"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".main.IntroActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".main.LoginActivity" android:exported="true" />
+
+        <activity android:name=".main.RegisterActivity" android:exported="true" />
+
+        <activity android:name=".main.MainActivity" android:exported="true" />
+
+        <activity android:name=".game.TrainingActivity" android:exported="true" />
+        <activity android:name=".game.GameDifferencesActivity" android:exported="true" />
+        <activity android:name=".game.GameColorsActivity" android:exported="true" />
+        <activity android:name=".game.GameNumbersActivity" android:exported="true" />
+
+        <activity android:name=".test.TestActivity" android:exported="true" />
+        <activity android:name=".test.TestReactionActivity" android:exported="true" />
+        <activity android:name=".test.TestFocusActivity" android:exported="true" />
+        <activity android:name=".test.TestObservationActivity" android:exported="true" />
+
+        <activity android:name=".main.ProfileActivity" android:exported="true" />
+        <activity android:name=".main.EditProfileActivity" android:exported="true" />
+        <activity android:name=".main.SettingsActivity" android:exported="true" />
+        <activity android:name=".main.AboutActivity" android:exported="true" />
+
+    </application>
+</manifest>

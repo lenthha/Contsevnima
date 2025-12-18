@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Концентрация внимания</string>
+
+    <string-array name="difficulty_levels">
+        <item>Легкий</item>
+        <item>Средний</item>
+        <item>Сложный</item>
+    </string-array>
+</resources>
